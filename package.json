@@ -1,0 +1,15 @@
+{
+  "name": "16-patti",
+  "version": "1.0.0",
+  "description": "16 PATTI - Pass, Match, Win. Four-player online card matching game.",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "assets": "node scripts/make-assets.js"
+  },
+  "dependencies": { "express": "^4.21.2", "socket.io": "^4.8.1" },
+  "devDependencies": { "socket.io-client": "^4.8.1" }
+}
