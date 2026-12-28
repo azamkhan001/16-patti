@@ -94,3 +94,195 @@ th{color:var(--gold)}
 #toast.show{transform:translate(-50%,0);visibility:visible}
 #confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}
 .flyer{position:fixed;z-index:15;width:48px;pointer-events:none}
+
+/* 16 PATTI premium visual upgrade — safe visual-only overrides */
+:root{
+  --gold:#d9b65b;
+  --gold-hi:#fff0bd;
+  --navy:#080d1c;
+  --black:#03050b;
+  --text:#f7f2e7;
+  --muted:#b5b8c7;
+}
+body{
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(24,48,83,.42),transparent 52%),
+    radial-gradient(circle at 50% -15%,#202c4b 0,#0b1123 43%,#03050b 100%);
+  letter-spacing:.01em;
+}
+.screen{gap:14px}
+.bar{max-width:1100px}
+.btn{
+  border:1px solid rgba(226,190,99,.9);
+  border-radius:15px;
+  background:linear-gradient(155deg,#202b4a 0%,#10182e 55%,#0a1020 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 7px 20px rgba(0,0,0,.38);
+  letter-spacing:.02em;
+  transition:transform .18s ease,filter .18s ease,box-shadow .18s ease;
+}
+.btn.gold{
+  color:#211806;
+  background:linear-gradient(145deg,#fff0b3 0%,#dfbb60 45%,#ad812b 100%);
+  border-color:#ffedac;
+  box-shadow:inset 0 1px 0 #fff8d8,0 7px 22px rgba(191,145,47,.24);
+}
+.btn.ghost{background:rgba(7,12,25,.55);border-color:rgba(217,182,91,.55)}
+.btn:not(:disabled):hover{filter:brightness(1.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 9px 26px rgba(0,0,0,.46)}
+.icon,.chip{
+  background:linear-gradient(145deg,rgba(28,39,65,.96),rgba(8,13,27,.96));
+  border-color:rgba(217,182,91,.68);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 5px 16px #0006;
+}
+.panel{
+  border:1px solid rgba(217,182,91,.68);
+  border-radius:24px;
+  background:linear-gradient(145deg,rgba(24,33,57,.97),rgba(7,11,22,.98));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 22px 60px rgba(0,0,0,.56);
+}
+input[type=text],select{
+  border-color:rgba(217,182,91,.55);
+  background:linear-gradient(145deg,#080d19,#050811);
+  box-shadow:inset 0 2px 8px #0008;
+}
+#felt{
+  border:8px solid #59451d;
+  outline:1px solid rgba(255,225,145,.9);
+  border-radius:38px;
+  background:
+    radial-gradient(ellipse at 50% 44%,rgba(35,132,87,.95) 0%,rgba(15,91,59,.98) 48%,#073321 100%),
+    #0d5838;
+  box-shadow:
+    inset 0 0 0 2px rgba(255,231,169,.12),
+    inset 0 0 65px rgba(0,0,0,.48),
+    0 0 0 5px rgba(179,139,51,.10),
+    0 18px 48px rgba(0,0,0,.62);
+}
+.who{
+  border:1px solid rgba(230,194,105,.62);
+  border-radius:16px;
+  background:linear-gradient(145deg,rgba(7,16,24,.94),rgba(4,9,17,.88));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 7px 18px rgba(0,0,0,.30);
+  padding:6px;
+}
+.who b{letter-spacing:.015em}
+.who small{color:#c6c9d2}
+.seat:has(.who) .who{transition:border-color .2s ease,box-shadow .2s ease}
+#message{
+  border:1px solid rgba(235,201,119,.76);
+  background:linear-gradient(145deg,rgba(5,13,17,.94),rgba(4,8,15,.94));
+  box-shadow:0 8px 24px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.08);
+  color:#fff4d7;
+}
+.card img{
+  border-radius:9%;
+  filter:drop-shadow(0 8px 9px rgba(0,0,0,.48));
+  transition:transform .18s ease,filter .18s ease;
+}
+.card:not(:disabled):hover img{transform:translateY(-7px);filter:drop-shadow(0 13px 12px rgba(0,0,0,.55))}
+#slots li{
+  border-color:rgba(217,182,91,.35);
+  background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(0,0,0,.12));
+}
+#toast{
+  border:1px solid rgba(217,182,91,.65);
+  box-shadow:0 10px 30px #0008;
+}
+@media (max-width:640px){
+  #felt{border-width:5px;border-radius:26px}
+  .panel{padding:17px;border-radius:20px}
+  .actions .btn{min-width:0;flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+
+/* ===== 16 PATTI PREMIUM MATCH DESIGN ===== */
+
+#felt {
+  border: 9px solid #9b7628;
+  outline: 2px solid #f5d77b;
+  border-radius: 48px;
+  background:
+    radial-gradient(ellipse at center, #267d50 0%, #105333 60%, #062b1a 100%);
+  box-shadow:
+    inset 0 0 45px #0009,
+    0 0 0 5px #3d2b12,
+    0 15px 40px #000c;
+}
+
+.who {
+  border: 2px solid #d4af37;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #18213d, #070b18);
+  box-shadow: 0 5px 18px #0009;
+  padding: 7px;
+}
+
+.who img {
+  filter: drop-shadow(0 3px 5px #0009);
+}
+
+.who b {
+  color: #fff0b3;
+  letter-spacing: .03em;
+}
+
+.seat {
+  filter: drop-shadow(0 4px 6px #0008);
+}
+
+.card img {
+  border-radius: 10px;
+  filter: drop-shadow(0 8px 12px #000b);
+  transition: transform .2s ease, filter .2s ease;
+}
+
+.card:not(:disabled):hover img {
+  transform: translateY(-10px);
+  filter: drop-shadow(0 12px 16px #000c);
+}
+
+.btn {
+  border: 1px solid #e6c45c;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #25345d, #0b122b);
+  box-shadow: 0 5px 16px #0009, inset 0 1px #ffffff20;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn.gold {
+  background: linear-gradient(145deg, #fff0ae, #d4a72e 60%, #a87919);
+  color: #211704;
+  border-color: #ffe8a0;
+}
+
+.btn:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #000b;
+}
+
+#message {
+  border: 1px solid #f0d477;
+  background: linear-gradient(145deg, #17213b, #060a16);
+  color: #fff0b3;
+  box-shadow: 0 5px 18px #0009;
+}
+
+#hand {
+  padding: 5px 0 10px;
+}
+
+@media (max-width: 600px) {
+  #felt {
+    border-width: 6px;
+    border-radius: 28px;
+  }
+
+  .who {
+    padding: 4px;
+  }
+
+  .actions .btn {
+    min-width: 130px;
+  }
+}
